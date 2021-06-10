@@ -1,2 +1,2 @@
-Welcome to the developer Guide for MIVAQ!
+Welcome to the developer guide for MIVAQ!
 
